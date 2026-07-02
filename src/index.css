@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-dark: #004d40;
+  --color-brand-medium: #00695c;
+  --color-brand-light: #2ecc71;
+  --color-brand-emerald: #10b981;
+  --color-brand-bg: #f4f7f6;
+  
+  --color-status-regular: #2ecc71;
+  --color-status-delayed: #e67e22;
+  --color-status-completed: #004d40;
+  --color-status-ahead: #3498db;
+  --color-status-stalled: #e74c3c;
+
+  --shadow-utility: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: var(--font-sans);
+    background-color: var(--color-brand-bg);
+    color: #1a2e2a;
+  }
+}
+
+.arabic-number {
+  font-feature-settings: "tnum";
+}
